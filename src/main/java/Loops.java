@@ -9,9 +9,14 @@ public class Loops {
      */
     public static int sumArrayWhile() {
         int[] numbers = {4, 6, 9, 5};
-        // Tu código aquí (usa while)
-        // consejo: declara la variable "sum" fuera del loop
-        return 0; // Sustituye el 0 por la variable sum
+        int sum = 0;
+        int count =0;
+         while(count < numbers.length ){
+             sum = sum + numbers[count];
+             count ++;
+        }
+
+        return sum;
     }
 
     /**
@@ -24,9 +29,16 @@ public class Loops {
      */
     public static int countEvenNumbersDoWhile() {
         int[] numbers = {4, 6, 9, 5, 8};
-        // Tu código aquí (usa do while)
+        int count = 0;
+        int i = 0;
+        do{
+            if(numbers[i] % 2 == 0){
+                count ++;
+            }
+            i++;
+        }while(i < numbers.length);
 
-        return 0; // Sustituye el 0 por la variable count
+        return count;
     }
 
     /**
@@ -39,10 +51,18 @@ public class Loops {
      */
     public static int findMaxWithFor() {
         int[] numbers = {4, 6, 9, 5, 3, 2};
-        // Tu código aquí (usa for)
-        // consejo: declara la variable "max" fuera del loop
+        int max = 0;
 
-        return 0; // Sustituye el 0 por la variable max
+        for (int i = 0; i < numbers.length ; i++){
+            if(i == 0)
+                max = numbers[i];
+
+            if((Math.max(max, numbers[i])) > max){
+                max = numbers[i];
+            }
+        }
+
+        return max;
     }
 
     public static void main(String[] args) {
